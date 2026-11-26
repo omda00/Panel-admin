@@ -1,9 +1,9 @@
 [
     {
-        "device_id": "device123",
-        "username": "user1",
-        "password": "pass123",
-        "expirydate": "31-12-2025",
+        "device_id": "da72e9f89a1fc5e2",
+        "username": "tr",
+        "password": "tr",
+        "expirydate": "27-11-2026",
         "Allowoffline": true
     },
     {
@@ -12,20 +12,5 @@
         "password": "pass456",
         "expirydate": "15-06-2025",
         "Allowoffline": false
-    },
-    {
-        "device_id": "device456",
-        "username": "dukeomda",
-        "password": "90807000",
-        "expirydate": "30-07-2026",
-        "Allowoffline": false
-    },
-{
-        "device_id": "da72e9f89a1fc5e2",
-        "username": "dukeomda",
-        "password": "90807000",
-        "expirydate": "27-11-2026",
-        "Allowoffline": true
-},
-
+    }
 ]
